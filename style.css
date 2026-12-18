@@ -1,0 +1,80 @@
+body{
+		background-image:url(winterbg.jpg);
+		background-color:powderblue;
+		font-family:Arial;
+		text-align:left;
+}
+
+h1{
+	background-color:crimson;
+	color:white;
+	  font-family: "Cinzel Decorative", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h3{
+	background-color:crimson;
+	color:white;
+	  font-family: "Cinzel Decorative", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h2{
+	  font-family: "Cinzel Decorative", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+top{
+	background-color:crimson;
+}
+
+a{
+	font-size:18px;
+	color:crimson;
+}
+
+a:hover{
+	color:white;
+	background-color:mediumturquoise;
+}
+
+.top{
+	background-color:crimson;
+}
+
+.bottom{
+	background-color:mediumturquoise;
+}
+
+
+.cinzel-decorative-regular {
+  font-family: "Cinzel Decorative", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.commissioner-<uniquifier> {
+  font-family: "Commissioner", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "FLAR" 0,
+    "VOLM" 0;
+}
+
+<p>{ 
+ font-family: "Commissioner", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "FLAR" 0,
+    "VOLM" 0;
+}
